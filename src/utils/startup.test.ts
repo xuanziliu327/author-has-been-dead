@@ -17,11 +17,11 @@ describe('resetHashRouteBeforeMount', () => {
   })
 
   it('preserves outer development query parameters while resetting the hash', () => {
-    window.history.replaceState(null, '', '/?debugDate=2026-11-23#/ending/yes')
+    window.history.replaceState(null, '', '/?debugDate=2026-11-22#/ending/yes')
 
     resetHashRouteBeforeMount()
 
-    expect(window.location.search).toBe('?debugDate=2026-11-23')
+    expect(window.location.search).toBe('?debugDate=2026-11-22')
     expect(window.location.hash).toBe('#/')
   })
 

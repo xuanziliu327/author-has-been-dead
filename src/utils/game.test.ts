@@ -11,8 +11,9 @@ describe('game utilities', () => {
   })
 
   it('checks the configured local calendar date', () => {
-    expect(isSpecialLocalDate(new Date(2026, 10, 23, 23, 59))).toBe(true)
-    expect(isSpecialLocalDate(new Date(2026, 10, 22, 23, 59))).toBe(false)
+    expect(isSpecialLocalDate(new Date(2026, 10, 22, 23, 59))).toBe(true)
+    expect(isSpecialLocalDate(new Date(2026, 10, 21, 23, 59))).toBe(false)
+    expect(isSpecialLocalDate(new Date(2026, 10, 23, 0, 0))).toBe(false)
   })
 
   it('formats media time', () => {

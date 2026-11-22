@@ -28,7 +28,7 @@ export const gameConfig: GameConfig = {
   riverIntervalMs: 300_000,
   riverNormalVolume: 0.34,
   riverContinuousVolume: 0.48,
-  specialDate: { year: 2026, month: 11, day: 23 },
+  specialDate: { year: 2026, month: 11, day: 22 },
   passwordHash: 'e0c51191f503e45214154c5868c568e62c84a57b4751c14002aecf2d48d17806',
   identityNameHash: '961c4013828abe2f2bbe37cbb1fe4fdc8b1978ddcf1762e9e0d78242445e9994',
   identityAgeHashes: [
